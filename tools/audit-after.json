@@ -1,0 +1,1150 @@
+{
+ "desktop": {
+  "contrastFails": [],
+  "contrastPasses": 24,
+  "contrastAll": [
+   {
+    "el": "a.skip-link \u201cSkip to content\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(20 26 43)",
+    "size": 14,
+    "ratio": 17.32,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cHelium\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(249 250 253)",
+    "size": 14,
+    "ratio": 5.76,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cYour work\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(249 250 253)",
+    "size": 14,
+    "ratio": 16.6,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "kbd#kbd-hint \u201cCtrl K\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(255 255 255)",
+    "size": 12,
+    "ratio": 6.01,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cExport\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(255 255 255)",
+    "size": 14,
+    "ratio": 17.32,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "button#new-item.btn.btn-primary \u201cNew work item\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(52 83 211)",
+    "size": 14,
+    "ratio": 6.32,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cYour work\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(230 238 255)",
+    "size": 14,
+    "ratio": 14.88,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.count \u201c12\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(230 238 255)",
+    "size": 13,
+    "ratio": 5.16,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "strong \u201c7 days left in trial\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(241 243 249)",
+    "size": 14,
+    "ratio": 15.61,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "p \u201cEnds Nov 19\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(241 243 249)",
+    "size": 13,
+    "ratio": 5.42,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "a \u201cSee plans\u201d",
+    "fg": "oklch(0.5 0.2 268)",
+    "bg": "rgb(241 243 249)",
+    "size": 14,
+    "ratio": 5.69,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "div.stat-value \u201c12\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(230 238 255)",
+    "size": 40,
+    "ratio": 14.88,
+    "need": 3,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-warning \u201c2 due today\u201d",
+    "fg": "oklch(0.48 0.11 70)",
+    "bg": "rgb(255 240 204)",
+    "size": 12,
+    "ratio": 5.94,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "b \u201c71%\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(200 214 255)",
+    "size": 13,
+    "ratio": 11.98,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "div#cap-total.big \u201c240 hteam total\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(255 255 255)",
+    "size": 40,
+    "ratio": 17.32,
+    "need": 3,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "button#act-more.link.link-btn \u201cView all (10)\u201d",
+    "fg": "oklch(0.5 0.2 268)",
+    "bg": "rgb(249 250 253)",
+    "size": 13,
+    "ratio": 6.05,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cY\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(168 90 40)",
+    "size": 12,
+    "ratio": 5.05,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-accent \u201cAssigned\u201d",
+    "fg": "oklch(0.5 0.2 268)",
+    "bg": "rgb(230 238 255)",
+    "size": 12,
+    "ratio": 5.43,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cJ\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(73 102 132)",
+    "size": 12,
+    "ratio": 5.97,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cP\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(148 75 64)",
+    "size": 12,
+    "ratio": 6.29,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-success \u201cDone\u201d",
+    "fg": "oklch(0.45 0.11 155)",
+    "bg": "rgb(218 247 227)",
+    "size": 12,
+    "ratio": 6.21,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cA\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(113 92 149)",
+    "size": 12,
+    "ratio": 5.73,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-danger \u201cAt risk\u201d",
+    "fg": "oklch(0.5 0.17 25)",
+    "bg": "rgb(255 231 228)",
+    "size": 12,
+    "ratio": 5.54,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar-lg \u201cMS\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(189 65 63)",
+    "size": 18,
+    "ratio": 5.26,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   }
+  ],
+  "noName": [],
+  "small": [
+   "input \u201cSearch work items and people\u201d 296\u00d723"
+  ],
+  "focusRules": [
+   ":focus-visible",
+   ".search:focus-within",
+   ".skip-link:focus",
+   ":is(h1, h2, main)[tabindex=\"-1\"]:focus:not(:focus-visible)",
+   ".toast button:focus-visible",
+   ".row-open:focus-visible"
+  ],
+  "outlineNone": [
+   ".search input",
+   ":is(h1, h2, main)[tabindex=\"-1\"]:focus:not(:focus-visible)"
+  ],
+  "reducedMotion": true,
+  "transitionAll": [],
+  "hoverUngated": [],
+  "headings": [
+   "H1 Your work",
+   "H2 Overview",
+   "H2 Workload",
+   "H2 Team performance",
+   "H2 Sprint capacity",
+   "H2 Recent activity",
+   "H2 Mira Solberg",
+   "H2 Upcoming",
+   "H2 Your week in short"
+  ],
+  "landmarks": [
+   "nav[Apps]",
+   "header",
+   "nav[Breadcrumb]",
+   "aside",
+   "main",
+   "nav[Views]",
+   "aside[Profile]"
+  ],
+  "skipLink": true,
+  "scrollRegions": [],
+  "truncated": [],
+  "smallText": [],
+  "overflowX": 0
+ },
+ "zoom200": {
+  "contrastFails": [],
+  "contrastPasses": 20,
+  "contrastAll": [
+   {
+    "el": "a.skip-link \u201cSkip to content\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(20 26 43)",
+    "size": 14,
+    "ratio": 17.32,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cHelium\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(249 250 253)",
+    "size": 14,
+    "ratio": 5.76,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cYour work\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(249 250 253)",
+    "size": 14,
+    "ratio": 16.6,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "kbd#kbd-hint \u201cCtrl K\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(255 255 255)",
+    "size": 12,
+    "ratio": 6.01,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.dd-label \u201cLast 7 days\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(255 255 255)",
+    "size": 13,
+    "ratio": 17.32,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cAssigned to you\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(230 238 255)",
+    "size": 14,
+    "ratio": 5.16,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "div.stat-value \u201c12\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(230 238 255)",
+    "size": 40,
+    "ratio": 14.88,
+    "need": 3,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-warning \u201c2 due today\u201d",
+    "fg": "oklch(0.48 0.11 70)",
+    "bg": "rgb(255 240 204)",
+    "size": 12,
+    "ratio": 5.94,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "b \u201c87%\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(52 83 211)",
+    "size": 13,
+    "ratio": 6.32,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "b \u201c71%\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(200 214 255)",
+    "size": 13,
+    "ratio": 11.98,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "div#cap-total.big \u201c240 hteam total\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(255 255 255)",
+    "size": 40,
+    "ratio": 17.32,
+    "need": 3,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "button \u201cMentions\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(241 243 249)",
+    "size": 13,
+    "ratio": 5.42,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "button#act-more.link.link-btn \u201cView all (10)\u201d",
+    "fg": "oklch(0.5 0.2 268)",
+    "bg": "rgb(249 250 253)",
+    "size": 13,
+    "ratio": 6.05,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cY\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(168 90 40)",
+    "size": 12,
+    "ratio": 5.05,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-accent \u201cAssigned\u201d",
+    "fg": "oklch(0.5 0.2 268)",
+    "bg": "rgb(230 238 255)",
+    "size": 12,
+    "ratio": 5.43,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cJ\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(73 102 132)",
+    "size": 12,
+    "ratio": 5.97,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cP\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(148 75 64)",
+    "size": 12,
+    "ratio": 6.29,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-success \u201cDone\u201d",
+    "fg": "oklch(0.45 0.11 155)",
+    "bg": "rgb(218 247 227)",
+    "size": 12,
+    "ratio": 6.21,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cA\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(113 92 149)",
+    "size": 12,
+    "ratio": 5.73,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-danger \u201cAt risk\u201d",
+    "fg": "oklch(0.5 0.17 25)",
+    "bg": "rgb(255 231 228)",
+    "size": 12,
+    "ratio": 5.54,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   }
+  ],
+  "noName": [],
+  "small": [
+   "input \u201cSearch work items and people\u201d 211\u00d723"
+  ],
+  "focusRules": [
+   ":focus-visible",
+   ".search:focus-within",
+   ".skip-link:focus",
+   ":is(h1, h2, main)[tabindex=\"-1\"]:focus:not(:focus-visible)",
+   ".toast button:focus-visible",
+   ".row-open:focus-visible"
+  ],
+  "outlineNone": [
+   ".search input",
+   ":is(h1, h2, main)[tabindex=\"-1\"]:focus:not(:focus-visible)"
+  ],
+  "reducedMotion": true,
+  "transitionAll": [],
+  "hoverUngated": [],
+  "headings": [
+   "H1 Your work",
+   "H2 Overview",
+   "H2 Workload",
+   "H2 Team performance",
+   "H2 Sprint capacity",
+   "H2 Recent activity"
+  ],
+  "landmarks": [
+   "nav[Apps]",
+   "header",
+   "nav[Breadcrumb]",
+   "aside",
+   "main",
+   "nav[Views]",
+   "aside[Profile]"
+  ],
+  "skipLink": true,
+  "scrollRegions": [],
+  "truncated": [],
+  "smallText": [],
+  "overflowX": 0
+ },
+ "w320": {
+  "contrastFails": [],
+  "contrastPasses": 20,
+  "contrastAll": [
+   {
+    "el": "a.skip-link \u201cSkip to content\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(20 26 43)",
+    "size": 14,
+    "ratio": 17.32,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cHelium\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(249 250 253)",
+    "size": 14,
+    "ratio": 5.76,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cYour work\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(249 250 253)",
+    "size": 14,
+    "ratio": 16.6,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.dd-label \u201cLast 7 days\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(255 255 255)",
+    "size": 13,
+    "ratio": 17.32,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cAssigned to you\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(230 238 255)",
+    "size": 14,
+    "ratio": 5.16,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "div.stat-value \u201c12\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(230 238 255)",
+    "size": 40,
+    "ratio": 14.88,
+    "need": 3,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-warning \u201c2 due today\u201d",
+    "fg": "oklch(0.48 0.11 70)",
+    "bg": "rgb(255 240 204)",
+    "size": 12,
+    "ratio": 5.94,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cNo due dates\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(255 255 255)",
+    "size": 13,
+    "ratio": 6.01,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "b \u201c87%\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(52 83 211)",
+    "size": 13,
+    "ratio": 6.32,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "b \u201c71%\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(200 214 255)",
+    "size": 13,
+    "ratio": 11.98,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "div#cap-total.big \u201c240 hteam total\u201d",
+    "fg": "oklch(0.22 0.035 270)",
+    "bg": "rgb(255 255 255)",
+    "size": 40,
+    "ratio": 17.32,
+    "need": 3,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "button \u201cMentions\u201d",
+    "fg": "oklch(0.5 0.025 270)",
+    "bg": "rgb(241 243 249)",
+    "size": 13,
+    "ratio": 5.42,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "button#act-more.link.link-btn \u201cView all (10)\u201d",
+    "fg": "oklch(0.5 0.2 268)",
+    "bg": "rgb(249 250 253)",
+    "size": 13,
+    "ratio": 6.05,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cY\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(168 90 40)",
+    "size": 12,
+    "ratio": 5.05,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-accent \u201cAssigned\u201d",
+    "fg": "oklch(0.5 0.2 268)",
+    "bg": "rgb(230 238 255)",
+    "size": 12,
+    "ratio": 5.43,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cJ\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(73 102 132)",
+    "size": 12,
+    "ratio": 5.97,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cP\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(148 75 64)",
+    "size": 12,
+    "ratio": 6.29,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-success \u201cDone\u201d",
+    "fg": "oklch(0.45 0.11 155)",
+    "bg": "rgb(218 247 227)",
+    "size": 12,
+    "ratio": 6.21,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cA\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(113 92 149)",
+    "size": 12,
+    "ratio": 5.73,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-danger \u201cAt risk\u201d",
+    "fg": "oklch(0.5 0.17 25)",
+    "bg": "rgb(255 231 228)",
+    "size": 12,
+    "ratio": 5.54,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   }
+  ],
+  "noName": [],
+  "small": [],
+  "focusRules": [
+   ":focus-visible",
+   ".search:focus-within",
+   ".skip-link:focus",
+   ":is(h1, h2, main)[tabindex=\"-1\"]:focus:not(:focus-visible)",
+   ".toast button:focus-visible",
+   ".row-open:focus-visible"
+  ],
+  "outlineNone": [
+   ".search input",
+   ":is(h1, h2, main)[tabindex=\"-1\"]:focus:not(:focus-visible)"
+  ],
+  "reducedMotion": true,
+  "transitionAll": [],
+  "hoverUngated": [],
+  "headings": [
+   "H1 Your work",
+   "H2 Overview",
+   "H2 Workload",
+   "H2 Team performance",
+   "H2 Sprint capacity",
+   "H2 Recent activity"
+  ],
+  "landmarks": [
+   "nav[Apps]",
+   "header",
+   "nav[Breadcrumb]",
+   "aside",
+   "main",
+   "nav[Views]",
+   "aside[Profile]"
+  ],
+  "skipLink": true,
+  "scrollRegions": [],
+  "truncated": [
+   {
+    "el": "strong \u201cPriya\u201d",
+    "title": "Priya"
+   },
+   {
+    "el": "strong \u201cJonas\u201d",
+    "title": "Jonas"
+   },
+   {
+    "el": "strong \u201cTom\u00e1s\u201d",
+    "title": "Tom\u00e1s"
+   }
+  ],
+  "smallText": [],
+  "overflowX": 0
+ },
+ "dark": {
+  "contrastFails": [],
+  "contrastPasses": 26,
+  "contrastAll": [
+   {
+    "el": "a.skip-link \u201cSkip to content\u201d",
+    "fg": "oklch(0.2 0.02 270)",
+    "bg": "rgb(230 232 237)",
+    "size": 14,
+    "ratio": 14.76,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cHelium\u201d",
+    "fg": "oklch(0.76 0.02 270)",
+    "bg": "rgb(18 20 25)",
+    "size": 14,
+    "ratio": 8.59,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cYour work\u201d",
+    "fg": "oklch(0.95 0.008 270)",
+    "bg": "rgb(18 20 25)",
+    "size": 14,
+    "ratio": 15.88,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "kbd#kbd-hint \u201cCtrl K\u201d",
+    "fg": "oklch(0.76 0.02 270)",
+    "bg": "rgb(25 28 34)",
+    "size": 12,
+    "ratio": 7.95,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cExport\u201d",
+    "fg": "oklch(0.95 0.008 270)",
+    "bg": "rgb(25 28 34)",
+    "size": 14,
+    "ratio": 14.71,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "button#new-item.btn.btn-primary \u201cNew work item\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(69 100 208)",
+    "size": 14,
+    "ratio": 5.27,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cYour work\u201d",
+    "fg": "oklch(0.95 0.008 270)",
+    "bg": "rgb(35 47 79)",
+    "size": 14,
+    "ratio": 11.38,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.count \u201c12\u201d",
+    "fg": "oklch(0.76 0.02 270)",
+    "bg": "rgb(35 47 79)",
+    "size": 13,
+    "ratio": 6.15,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "strong \u201c7 days left in trial\u201d",
+    "fg": "oklch(0.95 0.008 270)",
+    "bg": "rgb(33 36 44)",
+    "size": 14,
+    "ratio": 13.38,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "p \u201cEnds Nov 19\u201d",
+    "fg": "oklch(0.76 0.02 270)",
+    "bg": "rgb(33 36 44)",
+    "size": 13,
+    "ratio": 7.23,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "a \u201cSee plans\u201d",
+    "fg": "oklch(0.8 0.1 268)",
+    "bg": "rgb(33 36 44)",
+    "size": 14,
+    "ratio": 8.26,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cAssigned to you\u201d",
+    "fg": "oklch(0.76 0.02 270)",
+    "bg": "rgb(31 40 63)",
+    "size": 14,
+    "ratio": 6.83,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "div.stat-value \u201c12\u201d",
+    "fg": "oklch(0.95 0.008 270)",
+    "bg": "rgb(31 40 63)",
+    "size": 40,
+    "ratio": 12.63,
+    "need": 3,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-warning \u201c2 due today\u201d",
+    "fg": "oklch(0.88 0.11 85)",
+    "bg": "rgb(71 48 12)",
+    "size": 12,
+    "ratio": 8.58,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "b \u201c71%\u201d",
+    "fg": "oklch(0.95 0.008 270)",
+    "bg": "rgb(54 73 131)",
+    "size": 13,
+    "ratio": 7.43,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "div#cap-total.big \u201c240 hteam total\u201d",
+    "fg": "oklch(0.95 0.008 270)",
+    "bg": "rgb(25 28 34)",
+    "size": 40,
+    "ratio": 14.71,
+    "need": 3,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "button#act-more.link.link-btn \u201cView all (10)\u201d",
+    "fg": "oklch(0.8 0.1 268)",
+    "bg": "rgb(18 20 25)",
+    "size": 13,
+    "ratio": 9.8,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cY\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(168 90 40)",
+    "size": 12,
+    "ratio": 5.05,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-accent \u201cAssigned\u201d",
+    "fg": "oklch(0.8 0.1 268)",
+    "bg": "rgb(31 40 63)",
+    "size": 12,
+    "ratio": 7.79,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cJ\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(73 102 132)",
+    "size": 12,
+    "ratio": 5.97,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cP\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(148 75 64)",
+    "size": 12,
+    "ratio": 6.29,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-success \u201cDone\u201d",
+    "fg": "oklch(0.84 0.11 155)",
+    "bg": "rgb(25 56 37)",
+    "size": 12,
+    "ratio": 8.2,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar \u201cA\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(113 92 149)",
+    "size": 12,
+    "ratio": 5.73,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.pill.pill-danger \u201cAt risk\u201d",
+    "fg": "oklch(0.84 0.09 25)",
+    "bg": "rgb(81 35 32)",
+    "size": 12,
+    "ratio": 7.69,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span.avatar-lg \u201cMS\u201d",
+    "fg": "oklch(1 0 0)",
+    "bg": "rgb(189 65 63)",
+    "size": 18,
+    "ratio": 5.26,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   },
+   {
+    "el": "span \u201cSprint 22 progress\u201d",
+    "fg": "oklch(0.95 0.008 270)",
+    "bg": "rgb(31 40 63)",
+    "size": 14,
+    "ratio": 12.63,
+    "need": 4.5,
+    "pass": true,
+    "overImage": false
+   }
+  ],
+  "noName": [],
+  "small": [
+   "input \u201cSearch work items and people\u201d 296\u00d723"
+  ],
+  "focusRules": [
+   ":focus-visible",
+   ".search:focus-within",
+   ".skip-link:focus",
+   ":is(h1, h2, main)[tabindex=\"-1\"]:focus:not(:focus-visible)",
+   ".toast button:focus-visible",
+   ".row-open:focus-visible"
+  ],
+  "outlineNone": [
+   ".search input",
+   ":is(h1, h2, main)[tabindex=\"-1\"]:focus:not(:focus-visible)"
+  ],
+  "reducedMotion": true,
+  "transitionAll": [],
+  "hoverUngated": [],
+  "headings": [
+   "H1 Your work",
+   "H2 Overview",
+   "H2 Workload",
+   "H2 Team performance",
+   "H2 Sprint capacity",
+   "H2 Recent activity",
+   "H2 Mira Solberg",
+   "H2 Upcoming",
+   "H2 Your week in short"
+  ],
+  "landmarks": [
+   "nav[Apps]",
+   "header",
+   "nav[Breadcrumb]",
+   "aside",
+   "main",
+   "nav[Views]",
+   "aside[Profile]"
+  ],
+  "skipLink": true,
+  "scrollRegions": [],
+  "truncated": [],
+  "smallText": [],
+  "overflowX": 0
+ },
+ "tabStops": [
+  "Skip to content | outline=solid 2px | shadow=false",
+  "Work | outline=solid 2px | shadow=false",
+  "Inbox | outline=solid 2px | shadow=false",
+  "Calendar | outline=solid 2px | shadow=false",
+  "Reports | outline=solid 2px | shadow=false",
+  "Docs | outline=solid 2px | shadow=false",
+  "Help | outline=solid 2px | shadow=false",
+  "Notifications | outline=solid 2px | shadow=false",
+  "Switch to dark theme | outline=solid 2px | shadow=false",
+  "Settings | outline=solid 2px | shadow=false",
+  "Search work items and people | outline=none 3px | shadow=false",
+  "Export | outline=solid 2px | shadow=false",
+  "Share | outline=solid 2px | shadow=false",
+  "Invite | outline=solid 2px | shadow=false",
+  "New work item | outline=solid 2px | shadow=false",
+  "Home | outline=solid 2px | shadow=false",
+  "Drafts3 | outline=solid 2px | shadow=false",
+  "Your work12 | outline=solid 2px | shadow=false",
+  "Notes4 | outline=solid 2px | shadow=false",
+  "Browser Core | outline=solid 2px | shadow=false",
+  "Toggle Browser Core pages | outline=solid 2px | shadow=false",
+  "Overview | outline=solid 2px | shadow=false",
+  "Work items81 | outline=solid 2px | shadow=false",
+  "Sprints22 | outline=solid 2px | shadow=false",
+  "Modules6 | outline=solid 2px | shadow=false",
+  "Docs34 | outline=solid 2px | shadow=false",
+  "Intake5 | outline=solid 2px | shadow=false",
+  "Mobile | outline=solid 2px | shadow=false",
+  "Website | outline=solid 2px | shadow=false",
+  "Connect GitHub | outline=solid 2px | shadow=false",
+  "Connect Slack | outline=solid 2px | shadow=false",
+  "See plans | outline=solid 2px | shadow=false",
+  "Summary | outline=solid 2px | shadow=false",
+  "Assigned | outline=solid 2px | shadow=false",
+  "Created | outline=solid 2px | shadow=false",
+  "Subscribed | outline=solid 2px | shadow=false",
+  "Activity | outline=solid 2px | shadow=false",
+  "Time range | outline=solid 2px | shadow=false",
+  "Project | outline=solid 2px | shadow=false",
+  "Sprint | outline=solid 2px | shadow=false"
+ ],
+ "errs": []
+}

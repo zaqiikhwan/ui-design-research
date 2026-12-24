@@ -4,10 +4,22 @@ Riset singkat tentang cara membuat UI dengan bantuan AI, berawal dari sebuah pos
 plus contoh dashboard yang dibangun dengan aturan desain dari agent skills.
 
 **Preview dashboard:** https://zaqiikhwan.github.io/ui-design-research/dashboard/
+· **Break harness:** https://zaqiikhwan.github.io/ui-design-research/dashboard/harness.html
 
-| Desktop | Mobile |
+| Light | Dark | Mobile |
+| --- | --- | --- |
+| ![Desktop](screenshots/dashboard-desktop.png) | ![Dark](screenshots/dashboard-dark.png) | ![Mobile](screenshots/dashboard-mobile.png) |
+
+## Isi repo
+
+| File | Isi |
 | --- | --- |
-| ![Desktop](screenshots/dashboard-desktop.png) | ![Mobile](screenshots/dashboard-mobile.png) |
+| [RISET.md](RISET.md) | Riset lanjutan: standar SKILL.md dan DESIGN.md, design system "agent-first", peta tool AI untuk UI, peran design engineer, rencana belajar 8 minggu |
+| [AUDIT.md](AUDIT.md) | Audit dashboard dengan format `/better-interface`: 15 temuan (5 HIGH), kontras terukur sebelum/sesudah, bug yang hanya ketemu lewat tes |
+| [RANGKUMAN-SKILLS.md](RANGKUMAN-SKILLS.md) | Rangkuman aturan dari skill interfaces.dev (layout, tipografi, warna, UI, accessibility, motion, writing, workflow) |
+| [skills/helium-dashboard-ui/SKILL.md](skills/helium-dashboard-ui/SKILL.md) | Skill design system untuk dashboard ini (format agentskills.io), supaya agent berikutnya mengikuti token dan komponen yang sama |
+| [dashboard/](dashboard/) | `index.html` (dashboard) dan `harness.html` (skenario data terburuk) |
+| [tools/](tools/) | Script audit kontras, tes interaksi, dan skenario untuk Playwright |
 
 ## Konteks
 
@@ -35,8 +47,7 @@ lewat satu prompt di Wonder. Riset ini menelusuri bahan-bahannya.
   `break`, `explain-interface`), design system, review (`interface-review`, `viewport-audit`),
   dan workflow (`upskill`, `afk`).
 
-Rangkuman aturan dari empat skill (layout, typography, colors, UI polish):
-[RANGKUMAN-SKILLS.md](RANGKUMAN-SKILLS.md).
+Rangkuman aturannya: [RANGKUMAN-SKILLS.md](RANGKUMAN-SKILLS.md).
 
 ## Kaitannya dengan skill software engineer
 
@@ -48,6 +59,9 @@ Rangkuman aturan dari empat skill (layout, typography, colors, UI polish):
   (lihat `/setup-design-system`).
 - **Workflow berbasis agent.** Menulis skill sendiri, menyambungkan MCP, dan me-review hasil agent.
 - **Paham lisensi.** Contohnya Prism yang GPL-3.0.
+
+Buktinya dari repo ini ada di [AUDIT.md](AUDIT.md): dashboard yang terlihat rapi ternyata punya
+5 masalah HIGH, dan 6 bug baru ketemu saat dirender atau diklik. Pembahasan lengkapnya di [RISET.md](RISET.md).
 
 ## Dashboard
 
@@ -70,11 +84,16 @@ Interaksi dengan data dummy (JavaScript biasa, tanpa library):
 - Filter All/Mentions/Comments dan tombol View all di Recent activity, plus menu ⋯ per baris.
 - Tab Assigned/Created/Subscribed menampilkan daftar 16 work item dengan filter status; tab Activity menampilkan semua aktivitas.
 - Search (Ctrl/⌘ K) mencari work item dan orang, dengan navigasi panah dan Enter.
-- New work item menambah item baru ke daftar dan aktivitas. Tombol lain menampilkan toast.
-- Semua dropdown bisa dipakai dengan keyboard (panah, Enter, Escape).
+- Search memilih item atau orang dan membuka dialog detail. Dialog item punya "Mark as done" dengan Undo.
+- New work item menambah item baru ke daftar dan aktivitas, dengan aksi "Open" di toast.
+- Export mengunduh CSV sungguhan. Share menyalin link. Mute dan "Not now" punya Undo.
+- Tombol gelap/terang di rail kiri (default mengikuti OS, pilihan disimpan).
+- Link `#item-HLM-391` langsung membuka dialog item itu.
+- Semua kontrol bisa dipakai dengan keyboard. Ada skip link, dan fokus pindah saat ganti tab.
+- Menu dan tombol yang tidak dibuat untuk demo ini bilang terus terang bahwa fiturnya tidak ada.
 
-Bug yang ditemukan saat render pertama dan sudah diperbaiki: avatar tertutup cover, glyph logo dan
-⌘ tidak ada di font, panel kanan terlalu sempit, search dan tab terpotong di mobile.
+Hasil audit sesudah perbaikan: semua pasangan teks lulus WCAG AA di 1280, 640, 320px dan dark;
+23/23 tes interaksi lulus; tidak ada overflow di 4 skenario data terburuk. Detail di [AUDIT.md](AUDIT.md).
 
 Cara menjalankan: buka `dashboard/index.html` langsung di browser.
 
@@ -82,8 +101,13 @@ Cara menjalankan: buka `dashboard/index.html` langsung di browser.
 
 ```
 README.md
+RISET.md                 riset lanjutan dan rencana belajar
+AUDIT.md                 audit /better-interface, sebelum dan sesudah
 RANGKUMAN-SKILLS.md      rangkuman aturan desain (parafrase)
+skills/                  skill design system untuk dashboard ini
 dashboard/index.html     contoh dashboard
-screenshots/             hasil render desktop dan mobile
+dashboard/harness.html   skenario data terburuk (skill break)
+tools/                   audit kontras, tes interaksi, skenario (Playwright)
+screenshots/             hasil render
 sumber/                  SKILL.md asli dari jakubkrehel/skills + LICENSE (MIT)
 ```

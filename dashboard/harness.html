@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Break harness · dashboard</title>
+<style>
+  /* Harness chrome is deliberately plain and outside the design system (skill: break). */
+  body { margin: 0; padding: 24px; font: 14px/1.5 system-ui, sans-serif; background: #eee; color: #111; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  p.lead { margin: 0 0 24px; max-width: 70ch; }
+  section { margin-block-end: 40px; }
+  h2 { font-size: 15px; margin: 0 0 4px; }
+  .note { margin: 0 0 8px; padding: 6px 10px; background: #fff; border-inline-start: 4px solid #999; max-width: 90ch; }
+  .note.ok { border-color: #2a7; }
+  .note.broke { border-color: #c33; }
+  .row { display: flex; gap: 16px; flex-wrap: wrap; align-items: flex-start; }
+  figure { margin: 0; }
+  figcaption { font-size: 12px; color: #555; margin-block-end: 4px; }
+  iframe { border: 1px solid #aaa; background: #fff; display: block; }
+</style>
+</head>
+<body>
+<h1>Break harness: dashboard</h1>
+<p class="lead">Every scenario renders the real <code>index.html</code>, fed through the <code>?__data=</code> seam.
+Nothing here changes the dashboard's own styles. Notes under each label record what was seen when this page was looked at once.</p>
+
+<section>
+  <h2>default · typical data</h2>
+  <p class="note ok">Survived at both widths.</p>
+  <div class="row">
+    <figure><figcaption>390px</figcaption><iframe src="index.html" width="390" height="760" title="default, 390px"></iframe></figure>
+    <figure><figcaption>1280px</figcaption><iframe src="index.html" width="1280" height="760" title="default, 1280px"></iframe></figure>
+  </div>
+</section>
+
+<section>
+  <h2>long · 37-character name, 110-character title, one unbreakable 85-character string</h2>
+  <p class="note" id="note-long">See AUDIT.md, section “Break harness”.</p>
+  <div class="row">
+    <figure><figcaption>390px</figcaption><iframe src="index.html?__data=long" width="390" height="760" title="long strings, 390px"></iframe></figure>
+    <figure><figcaption>1280px</figcaption><iframe src="index.html?__data=long" width="1280" height="760" title="long strings, 1280px"></iframe></figure>
+  </div>
+</section>
+
+<section>
+  <h2>de · German-length strings (pseudo-localization)</h2>
+  <p class="note" id="note-de">See AUDIT.md, section “Break harness”.</p>
+  <div class="row">
+    <figure><figcaption>390px</figcaption><iframe src="index.html?__data=de" width="390" height="760" title="German strings, 390px"></iframe></figure>
+    <figure><figcaption>1280px</figcaption><iframe src="index.html?__data=de" width="1280" height="760" title="German strings, 1280px"></iframe></figure>
+  </div>
+</section>
+
+<section>
+  <h2>huge · six-digit counts and hours</h2>
+  <p class="note" id="note-huge">See AUDIT.md, section “Break harness”.</p>
+  <div class="row">
+    <figure><figcaption>390px</figcaption><iframe src="index.html?__data=huge" width="390" height="760" title="huge numbers, 390px"></iframe></figure>
+    <figure><figcaption>1280px</figcaption><iframe src="index.html?__data=huge" width="1280" height="760" title="huge numbers, 1280px"></iframe></figure>
+  </div>
+</section>
+
+<section>
+  <h2>empty · no items, no activity, zero completion</h2>
+  <p class="note" id="note-empty">See AUDIT.md, section “Break harness”.</p>
+  <div class="row">
+    <figure><figcaption>390px</figcaption><iframe src="index.html?__data=empty" width="390" height="760" title="empty, 390px"></iframe></figure>
+    <figure><figcaption>1280px</figcaption><iframe src="index.html?__data=empty" width="1280" height="760" title="empty, 1280px"></iframe></figure>
+  </div>
+</section>
+</body>
+</html>
