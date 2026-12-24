@@ -63,6 +63,16 @@ Aturan yang diterapkan, antara lain:
 - Logical properties (`inline-start`/`end`), `min-width: 0` dan `flex-shrink: 0` di tempat yang tepat.
 - Tanpa scroll horizontal di 320, 390, 768, 1024, dan 1280px.
 
+Interaksi dengan data dummy (JavaScript biasa, tanpa library):
+- Dropdown periode (7/14/30 hari, kuartal) mengubah kartu Overview dan Workload.
+- Dropdown proyek (Browser Core, Mobile, Website) mengubah grafik Team performance dengan animasi.
+- Dropdown sprint (22, 21, 20) mengubah Sprint capacity.
+- Filter All/Mentions/Comments dan tombol View all di Recent activity, plus menu ⋯ per baris.
+- Tab Assigned/Created/Subscribed menampilkan daftar 16 work item dengan filter status; tab Activity menampilkan semua aktivitas.
+- Search (Ctrl/⌘ K) mencari work item dan orang, dengan navigasi panah dan Enter.
+- New work item menambah item baru ke daftar dan aktivitas. Tombol lain menampilkan toast.
+- Semua dropdown bisa dipakai dengan keyboard (panah, Enter, Escape).
+
 Bug yang ditemukan saat render pertama dan sudah diperbaiki: avatar tertutup cover, glyph logo dan
 ⌘ tidak ada di font, panel kanan terlalu sempit, search dan tab terpotong di mobile.
 
